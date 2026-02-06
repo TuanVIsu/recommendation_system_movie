@@ -8,7 +8,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 db_config = {
-    'user': 'if0_41073549', 'password': 'mBWuH7Smcqo', 'host': 'sql205.infinityfree.com', 'database': 'if0_41073549_toithichphim',
+    'user': 'root', 'password': '', 'host': '127.0.0.1', 'database': 'xemphim',
     'port': 3306
 }
 

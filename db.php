@@ -1,8 +1,8 @@
 <?php
-$host = 'sql205.infinityfree.com';
-$db   = 'if0_41073549_toithichphim'; // Tên database của bạn
-$user = 'if0_41073549';
-$pass = 'mBWuH7Smcqo';
+$host = '127.0.0.1';
+$db   = 'xemphim'; // Tên database của bạn
+$user = 'root';
+$pass = '';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
